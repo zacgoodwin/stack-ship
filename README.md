@@ -1,5 +1,14 @@
 # stack-ship
 
+**Archived.** Moved to
+[zacgoodwin/zg-skills](https://github.com/zacgoodwin/zg-skills/tree/main/skills/stack-ship),
+which combines this with [z-adversarial-review](https://github.com/zacgoodwin/z-adversarial-review)
+into one Agent Skills repo, each skill versioned and released independently.
+Install: `npx skills add zacgoodwin/zg-skills --skill stack-ship`. Full
+commit history carried over via `git subtree`.
+
+---
+
 Claude Code skill that ships the current stax (`st`) branch through a
 four-stage quality pipeline:
 
